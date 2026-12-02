@@ -4,6 +4,23 @@
 ## 👋 About Me<br><br>I'm Yuvraj Singh, a Computer Science (AI & ML) student passionate about Cybersecurity. Currently learning Web Security, Mobile Security, VAPT, and Blue Teaming while building practical projects. I enjoy Linux, Python, and solving security challenges.
 
 
+## Featured projects
+
+| Repository | What it does |
+| --- | --- |
+| [Security Operation Center](https://github.com/Yuvraj-26-k/Security-Operation-Center) | React and FastAPI dashboard for exploring Windows Sysmon events and practicing SOC workflows. |
+| [ClearSkies](https://github.com/Yuvraj-26-k/promptwars) | Clean-air planning assistant for families and communities during winter smog. |
+| [SHEild](https://github.com/Yuvraj-26-k/SHEild) | Public-safety prototype with maps, historical crime data, and local reporting workflows. |
+
+## Defensive security tools
+
+- [SOC Log Analyzer](https://github.com/Yuvraj-26-k/soc-log-analyzer) summarizes text logs and surfaces candidate indicators for review.
+- [Security Evidence Collector](https://github.com/Yuvraj-26-k/security-evidence-collector) inventories local file metadata for DFIR practice.
+- [App Lens](https://github.com/Yuvraj-26-k/app-lens) inspects desktop executable formats, checksums, and section tables without running them.
+- [Site Advisory Check](https://github.com/Yuvraj-26-k/site-advisory-check) matches advertised web-server versions to potential NVD advisories.
+- [Repository Portfolio](https://github.com/users/Yuvraj-26-k/projects/3) organizes the public projects by tier.
+- [Browse all public repositories](https://github.com/Yuvraj-26-k?tab=repositories)
+
 ## 🌐 Socials:
 [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Yuvraj Singh) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ys9517711034@gmail.com) 
 
