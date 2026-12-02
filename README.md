@@ -16,6 +16,9 @@
 
 - [SOC Log Analyzer](https://github.com/Yuvraj-26-k/soc-log-analyzer) summarizes text logs and surfaces candidate indicators for review.
 - [Security Evidence Collector](https://github.com/Yuvraj-26-k/security-evidence-collector) inventories local file metadata for DFIR practice.
+- [App Lens](https://github.com/Yuvraj-26-k/app-lens) inspects desktop executable formats, checksums, and section tables without running them.
+- [Site Advisory Check](https://github.com/Yuvraj-26-k/site-advisory-check) matches advertised web-server versions to potential NVD advisories.
+- [Repository Portfolio](https://github.com/users/Yuvraj-26-k/projects/3) organizes the public projects by tier.
 - [Browse all public repositories](https://github.com/Yuvraj-26-k?tab=repositories)
 
 ## 🌐 Socials:
