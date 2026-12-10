@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 456" width="960" height="456" role="img" aria-labelledby="title desc">
   <title id="title">Yuvraj Singh — Security in orbit</title>
-  <desc id="desc">A gold sun with four orbiting planets on a dark star chart. Lavender represents detection, blue network visibility, orange digital evidence, and mint field notes.</desc>
+  <desc id="desc">Shooting stars cross a dark star chart as four planets orbit a gold sun. Lavender represents detection, blue network visibility, orange digital evidence, and mint field notes.</desc>
   <defs>
     <linearGradient id="space" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
       <stop stop-color="#060b15"/>
@@ -62,6 +62,16 @@
       <circle cx="70" cy="128" r=".66" fill="#b9a7fb" opacity=".61"/>
       <circle cx="157" cy="26" r=".72" fill="#80d9f6" opacity=".6"/>
     </pattern>
+    <linearGradient id="meteor-tail" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#f7fcff"/>
+      <stop offset=".24" stop-color="#a8dcff" stop-opacity=".84"/>
+      <stop offset="1" stop-color="#8cb9fc" stop-opacity="0"/>
+    </linearGradient>
+    <g id="meteor">
+      <path d="M0 1.5L100 -35L0 -1.5Z" fill="url(#meteor-tail)"/>
+      <circle r="4.5" fill="#a0d3fb" opacity=".24"/>
+      <circle r="1.8" fill="#f7fcff"/>
+    </g>
     <clipPath id="panel"><rect width="960" height="456" rx="22"/></clipPath>
     <clipPath id="solar-disc"><circle r="50"/></clipPath>
     <clipPath id="gas-disc"><circle r="14"/></clipPath>
@@ -107,6 +117,22 @@
     <ellipse cx="713" cy="218" rx="355" ry="286" fill="url(#nebula)"/>
     <path d="M410 0h550v456H410z" fill="url(#grid)"/>
     <path d="M423 0h537v456H423z" fill="url(#stars)" opacity=".66"/>
+    <g class="moving" aria-hidden="true">
+      <g transform="translate(899 84)">
+        <g opacity="0">
+          <use href="#meteor"/>
+          <animateTransform attributeName="transform" type="translate" values="0 0;0 0;-299 109;-299 109" keyTimes="0;.12;.34;1" dur="6.8s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;0;1;.85;0;0" keyTimes="0;.12;.16;.25;.34;1" dur="6.8s" repeatCount="indefinite"/>
+        </g>
+      </g>
+      <g transform="translate(828 293) scale(.78)">
+        <g opacity="0">
+          <use href="#meteor"/>
+          <animateTransform attributeName="transform" type="translate" values="0 0;0 0;-310 113;-310 113" keyTimes="0;.44;.62;1" dur="8.2s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;0;.8;.66;0;0" keyTimes="0;.44;.47;.56;.62;1" dur="8.2s" repeatCount="indefinite"/>
+        </g>
+      </g>
+    </g>
     <path d="M452 55V34h21m402 0h23v21M452 401v21h21m402 0h23v-21" fill="none" stroke="#8baac9" opacity=".27"/>
 
     <g fill="none" stroke="#a9d7f6" stroke-width=".9" opacity=".65">
@@ -157,7 +183,7 @@
     <g font-family="ui-monospace, Consolas, monospace">
       <text x="50" y="65" fill="#95d7ec" font-size="15" letter-spacing="2.8">SECURITY IN ORBIT</text>
       <path d="M50 91h41" stroke="#90cfe9" stroke-width="2"/>
-      <text x="50" y="301" fill="#b0c2d9" font-size="20">Cybersecurity · AI/ML</text>
+      <text x="50" y="301" fill="#b0c2d9" font-size="20">Cybersecurity · SOC · DFIR</text>
       <path d="M50 354h338" stroke="#6f87ac" opacity=".45"/>
       <text x="50" y="388" fill="#9daec6" font-size="15">@Yuvraj-26-k</text>
       <g font-size="12.7" fill="#c0cbe0">

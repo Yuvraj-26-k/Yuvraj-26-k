@@ -1,29 +1,31 @@
 # Yuvraj Singh
 
-<img src="./assets/solar-system.svg" alt="An animated solar system. Four planets orbit a sun, representing detection, network visibility, evidence, and field notes." width="960">
+<img src="./assets/solar-system.svg" alt="Four project planets orbit a sun as shooting stars cross the chart." width="960">
 
-**Cybersecurity · Defensive engineering · AI/ML**
+**Cybersecurity · Detection engineering · Digital forensics**
 
-I’m a B.Tech CSE student specializing in AI/ML. I build tools for security
-monitoring, triage, and investigations. I test in authorized environments and
-document what the results can tell you.
+I’m a B.Tech CSE student specializing in AI/ML. I build tools that help analysts
+triage suspicious activity, inspect network signals, and document evidence.
+I study ethical hacking and cybercrime investigation through authorized labs,
+with an emphasis on detection and incident reporting.
 
-[Explore the orbits](#project-orbits) · [Field notes](#field-notes) · [Portfolio](https://github.com/Yuvraj-26-k/projects)
+[Project planets](#project-planets) · [Field notes](#field-notes) · [Portfolio](https://github.com/Yuvraj-26-k/projects)
 
-## Project orbits
+## Project planets
 
-| Orbit | Explore |
-| :--- | :--- |
-| 🟣 **Detection** | [**Phish Triage**](https://github.com/Yuvraj-26-k/phish) · A terminal workflow for phishing and endpoint triage with local case tracking. |
-| 🔵 **Network visibility** | [**Sentinel-AI**](https://github.com/Yuvraj-26-k/Sentinel-AI) · Python network monitoring, service evidence, and optional AI explanations. |
-| 🟠 **Digital evidence** | [**Security Evidence Collector**](https://github.com/Yuvraj-26-k/security-evidence-collector) · A local file-metadata inventory and reporting tool for DFIR practice. |
-| 🟢 **Field notes** | [**Cybersecurity Field Notes**](https://github.com/Yuvraj-26-k/cybersecurity-field-notes) · Study guides and reporting templates for authorized lab work. |
+<p>
+  <a href="https://github.com/Yuvraj-26-k/phish"><img width="328" src="./assets/planet-phish.svg" alt="Phish Triage on GitHub — terminal-based phishing and endpoint triage"></a>
+  <a href="https://github.com/Yuvraj-26-k/Sentinel-AI"><img width="328" src="./assets/planet-sentinel.svg" alt="Sentinel-AI on GitHub — Python network monitoring and service evidence"></a>
+  <a href="https://github.com/Yuvraj-26-k/security-evidence-collector"><img width="328" src="./assets/planet-evidence.svg" alt="Security Evidence Collector on GitHub — local file metadata and DFIR reporting"></a>
+  <a href="https://github.com/Yuvraj-26-k/cybersecurity-field-notes"><img width="328" src="./assets/planet-field-notes.svg" alt="Cybersecurity Field Notes on GitHub — authorized lab study guides and report templates"></a>
+</p>
 
 <details>
-<summary><strong>Detection projects</strong></summary>
+<summary><strong>More SOC and investigation tools</strong></summary>
 
-- [Security Operation Center](https://github.com/Yuvraj-26-k/Security-Operation-Center) · A React and FastAPI dashboard for exploring Windows Sysmon events.
+- [SentinelSOC](https://github.com/Yuvraj-26-k/Security-Operation-Center) · A local React and FastAPI dashboard for Windows Sysmon events, alerts, and analyst triage.
 - [SOC Log Analyzer](https://github.com/Yuvraj-26-k/soc-log-analyzer) · A Python CLI for summarizing logs and identifying candidate indicators.
+- [App Lens](https://github.com/Yuvraj-26-k/app-lens) · A Bash CLI for inspecting executable metadata and sections.
 
 </details>
 
@@ -34,7 +36,7 @@ document what the results can tell you.
 - [Hash Generator](https://github.com/Yuvraj-26-k/Hash-Generator) · A Python utility for exploring text digests and generating reports.
 - [SHEild](https://github.com/Yuvraj-26-k/SHEild) · A public-safety prototype built around maps and historical crime data.
 
-**Toolkit:** Python, Bash, JavaScript, Linux, Wireshark, Networking.
+**Toolkit** · Python, Bash, JavaScript, Linux, Wireshark, Sysmon, FastAPI.
 
 </details>
 
