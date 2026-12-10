@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="504" viewBox="0 0 480 252" role="img" aria-labelledby="title desc">
   <title id="title">Night Shift — Yuvraj Singh</title>
-  <desc id="desc">A pixel-art investigator types demo evidence commands one character at a time. Their hands move with the keystrokes as rain falls, coffee steams, and a phone buzzes.</desc>
+  <desc id="desc">A pixel-art investigator types evidence commands, takes a sip of coffee, checks a buzzing phone, then returns to the keyboard beside a rainy window.</desc>
   <defs>
     <linearGradient id="wall"><stop stop-color="#131a34"/><stop offset="1" stop-color="#20203a"/></linearGradient>
     <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#151d43"/><stop offset="1" stop-color="#3a4268"/></linearGradient>
@@ -9,13 +9,13 @@
     <radialGradient id="lamp"><stop stop-color="#eab57a" stop-opacity=".22"/><stop offset="1" stop-color="#eab57a" stop-opacity="0"/></radialGradient>
     <clipPath id="panel"><rect width="480" height="252" rx="12"/></clipPath>
     <clipPath id="window"><path d="M164 28h128v144H164z"/></clipPath>
-    <!-- The terminal, hands, and key flashes share one fifteen-second clock. -->
+    <!-- The terminal, hands, and key flashes share one twenty-second clock. -->
     <clipPath id="typed-command-0">
       <rect id="command-width-0" x="260" y="117" width="0" height="8">
-        <animate attributeName="width" dur="15s" repeatCount="indefinite" calcMode="discrete"
-        keyTimes="0;0.028667;0.036867;0.043867;0.052933;0.060667;0.067067;0.075667;0.083067;0.092667;
-          0.100867;0.107867;0.116933;0.127133;0.133533;0.142133;0.149533;0.159133;0.167333;0.174333;
-          0.1834;0.191133;1"
+        <animate attributeName="width" dur="20s" repeatCount="indefinite" calcMode="discrete"
+        keyTimes="0;0.0215;0.02765;0.0329;0.0397;0.0455;0.0503;0.05675;0.0623;0.0695;
+          0.07565;0.0809;0.0877;0.09535;0.10015;0.1066;0.11215;0.11935;0.1255;0.13075;
+          0.13755;0.14335;1"
         values="0;2.9;5.8;8.7;11.6;14.5;17.4;20.3;23.2;26.1;
           29;31.9;34.8;37.7;40.6;43.5;46.4;49.3;52.2;55.1;
           58;60.9;60.9"/>
@@ -23,10 +23,10 @@
     </clipPath>
     <clipPath id="typed-command-1">
       <rect id="command-width-1" x="260" y="117" width="0" height="8">
-        <animate attributeName="width" dur="15s" repeatCount="indefinite" calcMode="discrete"
-        keyTimes="0;0.362;0.369733;0.376133;0.384733;0.392133;0.401733;0.4124;0.4194;0.428467;
-          0.4362;0.4426;0.4512;0.4586;0.4682;0.4764;0.4834;0.492467;0.5002;0.5066;
-          0.517667;0.525067;1"
+        <animate attributeName="width" dur="20s" repeatCount="indefinite" calcMode="discrete"
+        keyTimes="0;0.3715;0.3773;0.3821;0.38855;0.3941;0.4013;0.4093;0.41455;0.42135;
+          0.42715;0.43195;0.4384;0.44395;0.45115;0.4573;0.46255;0.46935;0.47515;0.47995;
+          0.48825;0.4938;1"
         values="0;2.9;5.8;8.7;11.6;14.5;17.4;20.3;23.2;26.1;
           29;31.9;34.8;37.7;40.6;43.5;46.4;49.3;52.2;55.1;
           58;60.9;60.9"/>
@@ -34,10 +34,10 @@
     </clipPath>
     <clipPath id="typed-command-2">
       <rect id="command-width-2" x="260" y="117" width="0" height="8">
-        <animate attributeName="width" dur="15s" repeatCount="indefinite" calcMode="discrete"
-        keyTimes="0;0.695333;0.702733;0.712333;0.720533;0.727533;0.7366;0.744333;0.750733;0.759333;
-          0.766733;0.776333;0.787;0.794;0.803067;0.8108;0.8172;0.8258;0.8332;0.8428;
-          0.851;0.858;0.867067;1"
+        <animate attributeName="width" dur="20s" repeatCount="indefinite" calcMode="discrete"
+        keyTimes="0;0.7515;0.75705;0.76425;0.7704;0.77565;0.78245;0.78825;0.79305;0.7995;
+          0.80505;0.81225;0.82025;0.8255;0.8323;0.8381;0.8429;0.84935;0.8549;0.8621;
+          0.86825;0.8735;0.8803;1"
         values="0;2.9;5.8;8.7;11.6;14.5;17.4;20.3;23.2;26.1;
           29;31.9;34.8;37.7;40.6;43.5;46.4;49.3;52.2;55.1;
           58;60.9;63.8;63.8"/>
@@ -64,6 +64,43 @@
         <path d="M326 171h6v7h-7v2h-9v-1h-4v-3h4v-2h5v-1h5z" fill="#ba8e82"/>
         <path d="M320 174h8v1h-8zM313 176h6v1h-6z" fill="#d5a68d"/>
     </g>
+    <g id="investigator-grip">
+      <path d="M-6-1h3v-3h4v1h3v5h-2v2h-7v-2h-2v-2h1z" fill="#b88b82"/>
+      <path d="M-5-1h5v1h-5zm2-2h4v1h-4z" fill="#d6a78d"/>
+    </g>
+    <g id="coffee-mug" shape-rendering="crispEdges">
+      <path d="M0 1h16v14h-3v2H2v-3H0z" fill="#bb6866"/>
+      <path d="M2 2h11v2H2zM1 6h2v8H1z" fill="#e59a82"/>
+      <path d="M2 4h11v2H2z" fill="#4f2f43"/>
+      <path d="M16 4h5v6h-5V8h3V6h-3z" fill="#d58978"/>
+      <path class="motion" d="M5 0h1v-4h2v-4H7v-4h1v-4h1v5H8v2h1v6H7v3zM12-2h1v-3h1v-6h-1v-3h1v2h1v8h-1v2z" fill="#d6c0cf" opacity=".42">
+        <animate attributeName="opacity" values=".22;.62;.4;.22" dur="2.5s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0 1;1 -1;0 -3;0 1" dur="2.5s" calcMode="discrete" repeatCount="indefinite"/>
+      </path>
+      <path class="steady" d="M5 0h1v-4h2v-4H7v-4h1v-4h1v5H8v2h1v6H7v3zM12-2h1v-3h1v-6h-1v-3h1v2h1v8h-1v2z" fill="#d6c0cf" opacity=".42"/>
+    </g>
+    <g id="coffee-tilt" transform="rotate(0 10 7)">
+      <animateTransform attributeName="transform" type="rotate" dur="20s" repeatCount="indefinite" calcMode="linear"
+          keyTimes="0;0.2375;0.2505;0.2615;0.281;0.293;0.3075;1" values="0 10 7;0 10 7;12 10 7;25 10 7;25 10 7;1 10 7;0 10 7;0 10 7"/>
+      <use href="#coffee-mug"/>
+    </g>
+    <g id="phone-desktop">
+      <path d="M410 174h2v-4h3v-4h16v2h3v4h-3v3h-19v-1z" fill="#151a2d"/>
+      <path d="M413 172h3v-4h14v3h-2v2h-15z" fill="#3c3862"/>
+      <path d="M417 169h10v2h-10z" fill="#84a7d3" opacity=".78"/>
+    </g>
+    <g id="phone-portrait" transform="rotate(0 6 12)" shape-rendering="crispEdges">
+      <animateTransform attributeName="transform" type="rotate" dur="20s" repeatCount="indefinite" calcMode="linear"
+          keyTimes="0;0.574;0.591;0.603;0.6375;0.65;0.671;1" values="-55 6 12;-55 6 12;0 6 12;8 6 12;8 6 12;2 6 12;-55 6 12;-55 6 12"/>
+      <path d="M0 2h2V0h9v2h2v17h-2v2H2v-2H0z" fill="#171b32" stroke="#8880b3"/>
+      <path d="M2 3h9v13H2z" fill="#a5b8e9"/>
+      <path d="M3 5h7v3H3zm0 5h7v1H3zm0 2h5v1H3z" fill="#514d88"/>
+      <path d="M5 18h3v1H5z" fill="#8a83b0"/>
+    </g>
+    <image id="investigator-head" x="345" y="101" width="45" height="50" image-rendering="pixelated"
+      href="data:image/png;base64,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"/>
+    <image id="investigator-head-front" x="348" y="101" width="39" height="50" image-rendering="pixelated"
+      href="data:image/png;base64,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"/>
   </defs>
   <g clip-path="url(#panel)">
     <rect width="480" height="252" fill="#101529"/>
@@ -133,19 +170,7 @@
       <path d="M430 131h25v3h-25z" fill="#d89776"/>
       <path d="M433 134h20v2h-20z" fill="#ffcf8e" opacity=".82"/>
       <path d="M414 158h12v4h-12z" fill="#29243b"/>
-      <path d="M220 172h26v4h-26z" fill="#45364a"/>
-      <path d="M224 159h16v14h-3v2h-11v-3h-2z" fill="#bb6866"/>
-      <path d="M226 160h11v2h-11z" fill="#e59a82"/>
-      <path d="M226 162h11v2h-11z" fill="#4f2f43"/>
-      <path d="M240 162h5v6h-5v-2h3v-2h-3z" fill="#d58978"/>
-      <path d="M225 164h2v8h-2z" fill="#e49578"/>
-      <g class="motion">
-        <path d="M229 158h1v-4h2v-4h-1v-4h1v-4h1v5h-1v2h1v6h-2v3zM235 156h1v-3h1v-6h-1v-3h1v2h1v8h-1v2z" fill="#d6c0cf" opacity=".56">
-          <animate attributeName="opacity" values=".18;.68;.3;.18" dur="2.4s" repeatCount="indefinite"/>
-          <animateTransform attributeName="transform" type="translate" values="0 1;1 -2;0 -4;0 1" dur="2.4s" calcMode="discrete" repeatCount="indefinite"/>
-        </path>
-      </g>
-      <path class="steady" d="M229 157h1v-4h2v-5h-1v-4h1v3h1v7h-2v3z" fill="#bfaabb" opacity=".47"/>
+      <path d="M243 173h28v4h-28z" fill="#45364a"/>
 
       <path d="M285 154h12v16h-12zM274 169h33v5h-33z" fill="#22253c"/>
       <path d="M278 169h25v2h-25z" fill="#47516a"/>
@@ -165,27 +190,27 @@
       <path d="M329 179h7v2h-7zm7-2h5v2h-5z" fill="#1a2235"/>
       <path d="M273 179h50v1h-50z" fill="#152130"/>
       <rect id="key-flash-left" class="motion" opacity="0" x="297" y="180" width="3" height="1" fill="#a9ffe2">
-        <animate attributeName="x" dur="15s" repeatCount="indefinite" calcMode="discrete"
-          keyTimes="0;0.028667;0.036867;0.043867;0.060667;0.083067;0.100867;0.107867;0.127133;0.133533;0.142133;0.149533;
-          0.159133;0.191133;0.376133;0.4124;0.4362;0.4426;0.4586;0.4764;0.695333;0.702733;0.712333;0.727533;
-          0.750733;0.759333;0.776333;0.794;0.803067;0.8108;0.8258;0.8332;0.867067;1"
+        <animate attributeName="x" dur="20s" repeatCount="indefinite" calcMode="discrete"
+          keyTimes="0;0.0215;0.02765;0.0329;0.0455;0.0623;0.07565;0.0809;0.09535;0.10015;0.1066;0.11215;
+          0.11935;0.14335;0.3821;0.4093;0.42715;0.43195;0.44395;0.4573;0.7515;0.75705;0.76425;0.77565;
+          0.79305;0.7995;0.81225;0.8255;0.8323;0.8381;0.84935;0.8549;0.8803;1"
           values="297;299;297;299;299;297;295;297;297;297;295;297;297;299;299;
           297;299;297;299;299;299;297;299;297;299;297;299;297;299;297;
           299;297;299;297"/>
-        <animate attributeName="y" dur="15s" repeatCount="indefinite" calcMode="discrete"
-          keyTimes="0;0.028667;0.036867;0.043867;0.060667;0.083067;0.100867;0.107867;0.127133;0.133533;0.142133;0.149533;
-          0.159133;0.191133;0.376133;0.4124;0.4362;0.4426;0.4586;0.4764;0.695333;0.702733;0.712333;0.727533;
-          0.750733;0.759333;0.776333;0.794;0.803067;0.8108;0.8258;0.8332;0.867067;1"
+        <animate attributeName="y" dur="20s" repeatCount="indefinite" calcMode="discrete"
+          keyTimes="0;0.0215;0.02765;0.0329;0.0455;0.0623;0.07565;0.0809;0.09535;0.10015;0.1066;0.11215;
+          0.11935;0.14335;0.3821;0.4093;0.42715;0.43195;0.44395;0.4573;0.7515;0.75705;0.76425;0.77565;
+          0.79305;0.7995;0.81225;0.8255;0.8323;0.8381;0.84935;0.8549;0.8803;1"
           values="180;180;179;179;180;179;180;180;180;180;180;180;179;180;179;
           180;180;179;179;179;180;179;179;180;179;179;179;179;180;179;
           179;180;180;180"/>
-        <animate attributeName="opacity" dur="15s" repeatCount="indefinite" calcMode="discrete"
-        keyTimes="0;0.028667;0.032333;0.036867;0.040533;0.043867;0.047533;0.060667;0.064333;0.083067;0.086733;0.100867;
-          0.104533;0.107867;0.111533;0.127133;0.1308;0.133533;0.1372;0.142133;0.1458;0.149533;0.1532;0.159133;
-          0.1628;0.191133;0.1948;0.376133;0.3798;0.4124;0.416067;0.4362;0.439867;0.4426;0.446267;0.4586;
-          0.462267;0.4764;0.480067;0.695333;0.699;0.702733;0.7064;0.712333;0.716;0.727533;0.7312;0.750733;
-          0.7544;0.759333;0.763;0.776333;0.78;0.794;0.797667;0.803067;0.806733;0.8108;0.814467;0.8258;
-          0.829467;0.8332;0.836867;0.867067;0.870733;1"
+        <animate attributeName="opacity" dur="20s" repeatCount="indefinite" calcMode="discrete"
+        keyTimes="0;0.0215;0.02425;0.02765;0.0304;0.0329;0.03565;0.0455;0.04825;0.0623;0.06505;0.07565;
+          0.0784;0.0809;0.08365;0.09535;0.0981;0.10015;0.1029;0.1066;0.10935;0.11215;0.1149;0.11935;
+          0.1221;0.14335;0.1461;0.3821;0.38485;0.4093;0.41205;0.42715;0.4299;0.43195;0.4347;0.44395;
+          0.4467;0.4573;0.46005;0.7515;0.75425;0.75705;0.7598;0.76425;0.767;0.77565;0.7784;0.79305;
+          0.7958;0.7995;0.80225;0.81225;0.815;0.8255;0.82825;0.8323;0.83505;0.8381;0.84085;0.84935;
+          0.8521;0.8549;0.85765;0.8803;0.88305;1"
         values="0;0.94;0;0.94;0;0.94;0;0.94;0;0.94;0;0.94;
           0;0.94;0;0.94;0;0.94;0;0.94;0;0.94;0;0.94;
           0;0.94;0;0.94;0;0.94;0;0.94;0;0.94;0;0.94;
@@ -194,29 +219,29 @@
           0;0.94;0;0.94;0;0"/>
       </rect>
       <rect id="key-flash-right" class="motion" opacity="0" x="316" y="180" width="3" height="1" fill="#a9ffe2">
-        <animate attributeName="x" dur="15s" repeatCount="indefinite" calcMode="discrete"
-          keyTimes="0;0.052933;0.067067;0.075667;0.092667;0.116933;0.167333;0.174333;0.1834;0.2138;0.362;0.369733;
-          0.384733;0.392133;0.401733;0.4194;0.428467;0.4512;0.4682;0.4834;0.492467;0.5002;0.5066;0.517667;
-          0.525067;0.547733;0.720533;0.7366;0.744333;0.766733;0.787;0.8172;0.8428;0.851;0.858;0.889733;
+        <animate attributeName="x" dur="20s" repeatCount="indefinite" calcMode="discrete"
+          keyTimes="0;0.0397;0.0503;0.05675;0.0695;0.0877;0.1255;0.13075;0.13755;0.16035;0.3715;0.3773;
+          0.38855;0.3941;0.4013;0.41455;0.42135;0.4384;0.45115;0.46255;0.46935;0.47515;0.47995;0.48825;
+          0.4938;0.5108;0.7704;0.78245;0.78825;0.80505;0.82025;0.8429;0.8621;0.86825;0.8735;0.8973;
           1"
           values="316;320;316;318;314;314;320;318;318;320;318;314;314;318;314;
           316;314;314;318;314;320;318;314;316;320;320;320;318;314;314;
           316;314;320;318;318;320;316"/>
-        <animate attributeName="y" dur="15s" repeatCount="indefinite" calcMode="discrete"
-          keyTimes="0;0.052933;0.067067;0.075667;0.092667;0.116933;0.167333;0.174333;0.1834;0.2138;0.362;0.369733;
-          0.384733;0.392133;0.401733;0.4194;0.428467;0.4512;0.4682;0.4834;0.492467;0.5002;0.5066;0.517667;
-          0.525067;0.547733;0.720533;0.7366;0.744333;0.766733;0.787;0.8172;0.8428;0.851;0.858;0.889733;
+        <animate attributeName="y" dur="20s" repeatCount="indefinite" calcMode="discrete"
+          keyTimes="0;0.0397;0.0503;0.05675;0.0695;0.0877;0.1255;0.13075;0.13755;0.16035;0.3715;0.3773;
+          0.38855;0.3941;0.4013;0.41455;0.42135;0.4384;0.45115;0.46255;0.46935;0.47515;0.47995;0.48825;
+          0.4938;0.5108;0.7704;0.78245;0.78825;0.80505;0.82025;0.8429;0.8621;0.86825;0.8735;0.8973;
           1"
           values="180;180;179;180;180;180;180;180;179;180;179;179;180;179;180;
           179;180;180;179;179;180;179;179;180;180;180;180;179;180;180;
           180;180;180;180;179;180;180"/>
-        <animate attributeName="opacity" dur="15s" repeatCount="indefinite" calcMode="discrete"
-        keyTimes="0;0.052933;0.0566;0.067067;0.070733;0.075667;0.079333;0.092667;0.096333;0.116933;0.1206;0.167333;
-          0.171;0.174333;0.178;0.1834;0.187067;0.2138;0.217467;0.362;0.365667;0.369733;0.3734;0.384733;
-          0.3884;0.392133;0.3958;0.401733;0.4054;0.4194;0.423067;0.428467;0.432133;0.4512;0.454867;0.4682;
-          0.471867;0.4834;0.487067;0.492467;0.496133;0.5002;0.503867;0.5066;0.510267;0.517667;0.521333;0.525067;
-          0.528733;0.547733;0.5514;0.720533;0.7242;0.7366;0.740267;0.744333;0.748;0.766733;0.7704;0.787;
-          0.790667;0.8172;0.820867;0.8428;0.846467;0.851;0.854667;0.858;0.861667;0.889733;0.8934;1"
+        <animate attributeName="opacity" dur="20s" repeatCount="indefinite" calcMode="discrete"
+        keyTimes="0;0.0397;0.04245;0.0503;0.05305;0.05675;0.0595;0.0695;0.07225;0.0877;0.09045;0.1255;
+          0.12825;0.13075;0.1335;0.13755;0.1403;0.16035;0.1631;0.3715;0.37425;0.3773;0.38005;0.38855;
+          0.3913;0.3941;0.39685;0.4013;0.40405;0.41455;0.4173;0.42135;0.4241;0.4384;0.44115;0.45115;
+          0.4539;0.46255;0.4653;0.46935;0.4721;0.47515;0.4779;0.47995;0.4827;0.48825;0.491;0.4938;
+          0.49655;0.5108;0.51355;0.7704;0.77315;0.78245;0.7852;0.78825;0.791;0.80505;0.8078;0.82025;
+          0.823;0.8429;0.84565;0.8621;0.86485;0.86825;0.871;0.8735;0.87625;0.8973;0.90005;1"
         values="0;0.94;0;0.94;0;0.94;0;0.94;0;0.94;0;0.94;
           0;0.94;0;0.94;0;0.94;0;0.94;0;0.94;0;0.94;
           0;0.94;0;0.94;0;0.94;0;0.94;0;0.94;0;0.94;
@@ -229,24 +254,24 @@
     <g font-family="Consolas, ui-monospace, monospace" font-size="4.9">
       <text x="269" y="107.5" fill="#a9c9cd">LOCAL EVIDENCE LAB</text>
       <g id="terminal-command-0" class="motion" opacity="1">
-        <animate attributeName="opacity" dur="15s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.333333;1" values="1;0;0"/>
+        <animate attributeName="opacity" dur="20s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.35;1" values="1;0;0"/>
         <text x="255" y="123" fill="#8ffacf">›</text>
         <text x="260" y="123" textLength="60.9" lengthAdjust="spacingAndGlyphs"
           fill="#8ffacf" clip-path="url(#typed-command-0)">Get-FileHash case.log</text>
         <g opacity="1">
-          <animate attributeName="opacity" dur="15s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.2138;1" values="1;0;0"/>
+          <animate attributeName="opacity" dur="20s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.16035;1" values="1;0;0"/>
           <rect x="260" y="119" width="1.4" height="4.5" fill="#b4fddd" shape-rendering="crispEdges">
-            <animate attributeName="x" dur="15s" repeatCount="indefinite" calcMode="discrete"
-        keyTimes="0;0.028667;0.036867;0.043867;0.052933;0.060667;0.067067;0.075667;0.083067;0.092667;
-          0.100867;0.107867;0.116933;0.127133;0.133533;0.142133;0.149533;0.159133;0.167333;0.174333;
-          0.1834;0.191133;1"
+            <animate attributeName="x" dur="20s" repeatCount="indefinite" calcMode="discrete"
+        keyTimes="0;0.0215;0.02765;0.0329;0.0397;0.0455;0.0503;0.05675;0.0623;0.0695;
+          0.07565;0.0809;0.0877;0.09535;0.10015;0.1066;0.11215;0.11935;0.1255;0.13075;
+          0.13755;0.14335;1"
         values="260;262.9;265.8;268.7;271.6;274.5;277.4;280.3;283.2;286.1;
           289;291.9;294.8;297.7;300.6;303.5;306.4;309.3;312.2;315.1;
           318;320.9;320.9"/>
           </rect>
         </g>
         <g id="terminal-output-0" opacity="0">
-          <animate attributeName="opacity" dur="15s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.224467;1" values="0;1;1"/>
+          <animate attributeName="opacity" dur="20s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.16835;1" values="0;1;1"/>
           <text x="255" y="133" fill="#9fefc8">SHA256  8C7A...405E</text>
           <text x="255" y="142" fill="#729a99">Evidence hash saved</text>
           <path d="M255 145h3v2h-3z" fill="#8ffacf">
@@ -255,24 +280,24 @@
         </g>
       </g>
       <g id="terminal-command-1" class="motion" opacity="0">
-        <animate attributeName="opacity" dur="15s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.333333;0.666667;1" values="0;1;0;0"/>
+        <animate attributeName="opacity" dur="20s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.35;0.73;1" values="0;1;0;0"/>
         <text x="255" y="123" fill="#8ffacf">›</text>
         <text x="260" y="123" textLength="60.9" lengthAdjust="spacingAndGlyphs"
           fill="#8ffacf" clip-path="url(#typed-command-1)">python inventory.py .</text>
         <g opacity="1">
-          <animate attributeName="opacity" dur="15s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.547733;1" values="1;0;0"/>
+          <animate attributeName="opacity" dur="20s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5108;1" values="1;0;0"/>
           <rect x="260" y="119" width="1.4" height="4.5" fill="#b4fddd" shape-rendering="crispEdges">
-            <animate attributeName="x" dur="15s" repeatCount="indefinite" calcMode="discrete"
-        keyTimes="0;0.362;0.369733;0.376133;0.384733;0.392133;0.401733;0.4124;0.4194;0.428467;
-          0.4362;0.4426;0.4512;0.4586;0.4682;0.4764;0.4834;0.492467;0.5002;0.5066;
-          0.517667;0.525067;1"
+            <animate attributeName="x" dur="20s" repeatCount="indefinite" calcMode="discrete"
+        keyTimes="0;0.3715;0.3773;0.3821;0.38855;0.3941;0.4013;0.4093;0.41455;0.42135;
+          0.42715;0.43195;0.4384;0.44395;0.45115;0.4573;0.46255;0.46935;0.47515;0.47995;
+          0.48825;0.4938;1"
         values="260;262.9;265.8;268.7;271.6;274.5;277.4;280.3;283.2;286.1;
           289;291.9;294.8;297.7;300.6;303.5;306.4;309.3;312.2;315.1;
           318;320.9;320.9"/>
           </rect>
         </g>
         <g id="terminal-output-1" opacity="0">
-          <animate attributeName="opacity" dur="15s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5584;1" values="0;1;1"/>
+          <animate attributeName="opacity" dur="20s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5188;1" values="0;1;1"/>
           <text x="255" y="133" fill="#a9defa">4 files inventoried</text>
           <text x="255" y="142" fill="#729a99">Report: case.json</text>
           <path d="M255 145h3v2h-3z" fill="#8ffacf">
@@ -281,24 +306,24 @@
         </g>
       </g>
       <g id="terminal-command-2" class="motion" opacity="0">
-        <animate attributeName="opacity" dur="15s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.666667;1" values="0;1;0"/>
+        <animate attributeName="opacity" dur="20s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.73;1" values="0;1;0"/>
         <text x="255" y="123" fill="#8ffacf">›</text>
         <text x="260" y="123" textLength="63.8" lengthAdjust="spacingAndGlyphs"
           fill="#8ffacf" clip-path="url(#typed-command-2)">Get-Content events.log</text>
         <g opacity="1">
-          <animate attributeName="opacity" dur="15s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.889733;1" values="1;0;0"/>
+          <animate attributeName="opacity" dur="20s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.8973;1" values="1;0;0"/>
           <rect x="260" y="119" width="1.4" height="4.5" fill="#b4fddd" shape-rendering="crispEdges">
-            <animate attributeName="x" dur="15s" repeatCount="indefinite" calcMode="discrete"
-        keyTimes="0;0.695333;0.702733;0.712333;0.720533;0.727533;0.7366;0.744333;0.750733;0.759333;
-          0.766733;0.776333;0.787;0.794;0.803067;0.8108;0.8172;0.8258;0.8332;0.8428;
-          0.851;0.858;0.867067;1"
+            <animate attributeName="x" dur="20s" repeatCount="indefinite" calcMode="discrete"
+        keyTimes="0;0.7515;0.75705;0.76425;0.7704;0.77565;0.78245;0.78825;0.79305;0.7995;
+          0.80505;0.81225;0.82025;0.8255;0.8323;0.8381;0.8429;0.84935;0.8549;0.8621;
+          0.86825;0.8735;0.8803;1"
         values="260;262.9;265.8;268.7;271.6;274.5;277.4;280.3;283.2;286.1;
           289;291.9;294.8;297.7;300.6;303.5;306.4;309.3;312.2;315.1;
           318;320.9;323.8;323.8"/>
           </rect>
         </g>
         <g id="terminal-output-2" opacity="0">
-          <animate attributeName="opacity" dur="15s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.9004;1" values="0;1;1"/>
+          <animate attributeName="opacity" dur="20s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.9053;1" values="0;1;1"/>
           <text x="255" y="133" fill="#e6c18b">Sysmon / ProcessCreate</text>
           <text x="255" y="142" fill="#729a99">Awaiting analyst review</text>
           <path d="M255 145h3v2h-3z" fill="#8ffacf">
@@ -319,41 +344,49 @@
       <path d="M393 149h10v4h6v27h-5v19h-5v17h-8v-17h-11v-8h9v-20h4z" fill="#252339"/>
       <path d="M400 155h5v27h-5zM396 183h5v13h-5zM388 215h7v15h-7zM373 229h36v4h-36z" fill="#39304a"/>
       <path d="M376 231h5v5h-5zM403 231h5v5h-5z" fill="#19192b"/>
-      <path d="M359 146h23v5h11v7h6v38h-8v11h-41v-9h-10v-32h6v-13h13z" fill="#222a42"/>
-      <path d="M362 147h18v6h10v5h5v24h-10v-12h-10v-8h-15v-7h-8v-3h10z" fill="#374362"/>
-      <path d="M350 157h8v6h-6v11h-5v14h-9v-21h6v-7h6z" fill="#476079"/>
-      <path d="M388 170h6v27h-9v9h-14v-8h8v-19h9z" fill="#151e33"/>
-      <path d="M357 196h34v14h-8v8h-23v-7h-14v-9h11z" fill="#191e33"/>
-      <path d="M347 207h18v14h-5v11h-16v-10h3z" fill="#252c43"/>
+      <path d="M359 146h21v2h7v3h6v6h4v7h2v29h-5v9h-8v5h-36v-6h-7v-7h-4v-19h3v-10h4v-8h5v-6h8z" fill="#253047"/>
+      <path d="M359 148h6v4h8v-4h7v2h7v3h5v5h4v8h-4v-6h-6v-3h-8v-1h-10v1h-9v3h-8v5h-6v-6h4v-6h6v-3h4z" fill="#3b4a63"/>
+      <path d="M359 149h7v3h8v-3h6v3h-6v3h-11v-2h-4z" fill="#182437"/>
+      <path d="M347 160h6v4h-3v8h-3v10h-4v-11h2v-7h2z" fill="#495b72"/>
+      <path d="M391 169h5v20h-4v9h-7v6h-9v-5h6v-8h4v-10h3v-8h2z" fill="#192438"/>
+      <path d="M353 191h9v2h11v2h-15v-2h-5zm17-17h9v2h-9zM355 197h14v1h-14z" fill="#526079" opacity=".49"/>
+      <path d="M354 199h37v9h-5v5h-8v5h-19v-5h-9v-5h-5v-5h9z" fill="#1b2335"/>
+      <path d="M351 208h17v4h-3v9h-5v11h-16v-9h3v-9h4z" fill="#2a3348"/>
+      <path d="M350 214h6v3h-2v8h-3v3h-3v-6h2z" fill="#3a465a" opacity=".61"/>
       <path d="M342 229h19v5h-5v3h-23v-4h9z" fill="#111725"/>
 
-      <path d="M353 108h24v3h7v9h3v14h-4v7h-7v9h-14v-9h-10v-5h-4v-8h4z" fill="#85676e"/>
-      <path d="M350 120h14v15h-3v6h-8v-5h-5v-5h-4v-3h4v-4h2z" fill="#b58d85"/>
-      <path d="M351 123h6v1h-6zM349 132h7v1h-7z" fill="#3a3c52"/>
-      <path d="M355 104h19v2h9v4h4v7h3v14h-3v5h-6v-13h-7v-8h-14v3h-10v6h-4v-13h3v-3h6z" fill="#18243b"/>
-      <path d="M352 108h17v-2h10v3h-8v2h-14v3h-9v-3h4z" fill="#52607a"/>
-      <path d="M353 124h12v2h-12zM351 123h8v5h-2v-4h-6z" fill="#8de4d5"/>
-      <path d="M377 108h5v3h4v14h-3v-12h-6z" fill="#647d9c"/>
-      <path d="M375 121h9v3h3v11h-3v3h-9v-4h-2v-10h2z" fill="#293650"/>
-      <path d="M377 124h6v9h-6z" fill="#768ca7"/>
-      <path d="M378 126h2v5h-2z" fill="#a8c7d1"/>
-      <path d="M379 138h3v10h-3z" fill="#222a44"/>
+      <use class="steady" href="#investigator-head"/>
+      <g class="motion" transform="translate(367 135)">
+        <g id="head-tilt" transform="rotate(0)">
+          <animateTransform attributeName="transform" type="rotate" dur="20s" repeatCount="indefinite" calcMode="linear"
+          keyTimes="0;0.237;0.2565;0.279;0.3025;0.542;0.5615;0.6075;0.6365;0.6675;0.6995;1" values="0;0;-5;-4;0;0;3;14;14;3;0;0"/>
+          <g id="head-turn" transform="scale(1 1)">
+            <animateTransform attributeName="transform" type="scale" dur="20s" repeatCount="indefinite" calcMode="linear"
+          keyTimes="0;0.541;0.545;0.5545;0.558;0.6725;0.677;0.688;0.6935;1" values="1 1;1 1;.82 1;-.82 1;-1 1;-1 1;-.82 1;.82 1;1 1;1 1"/>
+            <animate attributeName="opacity" dur="20s" repeatCount="indefinite" calcMode="discrete"
+              keyTimes="0;.545;.5545;.677;.688;1" values="1;0;1;0;1;1"/>
+            <use href="#investigator-head" x="-367" y="-135"/>
+          </g>
+          <use href="#investigator-head-front" x="-367" y="-135" opacity="0">
+            <animate attributeName="opacity" dur="20s" repeatCount="indefinite" calcMode="discrete"
+              keyTimes="0;.545;.5545;.677;.688;1" values="0;1;0;1;0;0"/>
+          </use>
+        </g>
+      </g>
 
       <path d="M350 154h13v8h-8v4h-14v4h-13v4h-20v-6h18v-4h11v-5h13z" fill="#344660"/>
       <path d="M339 160h13v2h-10v3h-12v4h-17v-2h13v-3h13z" fill="#526983"/>
-      <path d="M357 161h15v8h-7v7h-11v4h-22v-5h-5v-6h22v-4h8z" fill="#3f5271"/>
-      <path d="M350 169h14v3h-12v3h-22v-3h20z" fill="#61748b"/>
       <use id="typing-left" class="motion" href="#typing-hand-left" x="0" y="0">
-        <animate attributeName="x" dur="15s" repeatCount="indefinite" calcMode="discrete"
-          keyTimes="0;0.026533;0.028667;0.031933;0.034733;0.036867;0.040133;0.041733;0.043867;0.047133;0.058533;0.060667;
-          0.063933;0.080933;0.083067;0.086333;0.098733;0.100867;0.104133;0.105733;0.107867;0.111133;0.125;0.127133;
-          0.1304;0.1314;0.133533;0.1368;0.14;0.142133;0.1454;0.1474;0.149533;0.1528;0.157;0.159133;
-          0.1624;0.189;0.191133;0.1944;0.374;0.376133;0.3794;0.410267;0.4124;0.415667;0.434067;0.4362;
-          0.439467;0.440467;0.4426;0.445867;0.456467;0.4586;0.461867;0.474267;0.4764;0.479667;0.6932;0.695333;
-          0.6986;0.7006;0.702733;0.706;0.7102;0.712333;0.7156;0.7254;0.727533;0.7308;0.7486;0.750733;
-          0.754;0.7572;0.759333;0.7626;0.7742;0.776333;0.7796;0.791867;0.794;0.797267;0.800933;0.803067;
-          0.806333;0.808667;0.8108;0.814067;0.823667;0.8258;0.829067;0.831067;0.8332;0.836467;0.864933;0.867067;
-          0.870333;1"
+        <animate attributeName="x" dur="20s" repeatCount="indefinite" calcMode="discrete"
+          keyTimes="0;0.0199;0.0215;0.02395;0.02605;0.02765;0.0301;0.0313;0.0329;0.03535;0.0439;0.0455;
+          0.04795;0.0607;0.0623;0.06475;0.07405;0.07565;0.0781;0.0793;0.0809;0.08335;0.09375;0.09535;
+          0.0978;0.09855;0.10015;0.1026;0.105;0.1066;0.10905;0.11055;0.11215;0.1146;0.11775;0.11935;
+          0.1218;0.14175;0.14335;0.1458;0.3805;0.3821;0.38455;0.4077;0.4093;0.41175;0.42555;0.42715;
+          0.4296;0.43035;0.43195;0.4344;0.44235;0.44395;0.4464;0.4557;0.4573;0.45975;0.7499;0.7515;
+          0.75395;0.75545;0.75705;0.7595;0.76265;0.76425;0.7667;0.77405;0.77565;0.7781;0.79145;0.79305;
+          0.7955;0.7979;0.7995;0.80195;0.81065;0.81225;0.8147;0.8239;0.8255;0.82795;0.8307;0.8323;
+          0.83475;0.8365;0.8381;0.84055;0.84775;0.84935;0.8518;0.8533;0.8549;0.85735;0.8787;0.8803;
+          0.88275;1"
           values="0;1;1;0;0;0;0;1;1;0;1;1;0;0;0;
           0;-1;-1;0;0;0;0;0;0;0;0;0;0;-1;-1;
           0;0;0;0;0;0;0;1;1;0;1;1;0;0;0;
@@ -361,16 +394,16 @@
           0;0;0;0;1;1;0;0;0;0;1;1;0;0;0;
           0;1;1;0;0;0;0;1;1;0;0;0;0;1;1;
           0;0;0;0;1;1;0;0"/>
-        <animate attributeName="y" dur="15s" repeatCount="indefinite" calcMode="discrete"
-          keyTimes="0;0.026533;0.028667;0.031933;0.034733;0.036867;0.040133;0.041733;0.043867;0.047133;0.058533;0.060667;
-          0.063933;0.080933;0.083067;0.086333;0.098733;0.100867;0.104133;0.105733;0.107867;0.111133;0.125;0.127133;
-          0.1304;0.1314;0.133533;0.1368;0.14;0.142133;0.1454;0.1474;0.149533;0.1528;0.157;0.159133;
-          0.1624;0.189;0.191133;0.1944;0.374;0.376133;0.3794;0.410267;0.4124;0.415667;0.434067;0.4362;
-          0.439467;0.440467;0.4426;0.445867;0.456467;0.4586;0.461867;0.474267;0.4764;0.479667;0.6932;0.695333;
-          0.6986;0.7006;0.702733;0.706;0.7102;0.712333;0.7156;0.7254;0.727533;0.7308;0.7486;0.750733;
-          0.754;0.7572;0.759333;0.7626;0.7742;0.776333;0.7796;0.791867;0.794;0.797267;0.800933;0.803067;
-          0.806333;0.808667;0.8108;0.814067;0.823667;0.8258;0.829067;0.831067;0.8332;0.836467;0.864933;0.867067;
-          0.870333;1"
+        <animate attributeName="y" dur="20s" repeatCount="indefinite" calcMode="discrete"
+          keyTimes="0;0.0199;0.0215;0.02395;0.02605;0.02765;0.0301;0.0313;0.0329;0.03535;0.0439;0.0455;
+          0.04795;0.0607;0.0623;0.06475;0.07405;0.07565;0.0781;0.0793;0.0809;0.08335;0.09375;0.09535;
+          0.0978;0.09855;0.10015;0.1026;0.105;0.1066;0.10905;0.11055;0.11215;0.1146;0.11775;0.11935;
+          0.1218;0.14175;0.14335;0.1458;0.3805;0.3821;0.38455;0.4077;0.4093;0.41175;0.42555;0.42715;
+          0.4296;0.43035;0.43195;0.4344;0.44235;0.44395;0.4464;0.4557;0.4573;0.45975;0.7499;0.7515;
+          0.75395;0.75545;0.75705;0.7595;0.76265;0.76425;0.7667;0.77405;0.77565;0.7781;0.79145;0.79305;
+          0.7955;0.7979;0.7995;0.80195;0.81065;0.81225;0.8147;0.8239;0.8255;0.82795;0.8307;0.8323;
+          0.83475;0.8365;0.8381;0.84055;0.84775;0.84935;0.8518;0.8533;0.8549;0.85735;0.8787;0.8803;
+          0.88275;1"
           values="0;-1;1;0;-1;1;0;-1;1;0;-1;1;0;-1;1;
           0;-1;1;0;-1;1;0;-1;1;0;-1;1;0;-1;1;
           0;-1;1;0;-1;1;0;-1;1;0;-1;1;0;-1;1;
@@ -380,17 +413,22 @@
           0;-1;1;0;-1;1;0;0"/>
       </use>
       <use class="steady" href="#typing-hand-left"/>
+      <g id="right-typing-pose">
+<animate attributeName="opacity" dur="20s" repeatCount="indefinite" calcMode="discrete"
+          keyTimes="0;0.178;0.3465;0.5415;0.7015;1" values="1;0;1;0;1;1"/>
+      <path d="M357 161h15v8h-7v7h-11v4h-22v-5h-5v-6h22v-4h8z" fill="#3f5271"/>
+      <path d="M350 169h14v3h-12v3h-22v-3h20z" fill="#61748b"/>
       <use id="typing-right" class="motion" href="#typing-hand-right" x="0" y="0">
-        <animate attributeName="x" dur="15s" repeatCount="indefinite" calcMode="discrete"
-          keyTimes="0;0.0508;0.052933;0.0562;0.064933;0.067067;0.070333;0.073533;0.075667;0.078933;0.090533;0.092667;
-          0.095933;0.1148;0.116933;0.1202;0.1652;0.167333;0.1706;0.1722;0.174333;0.1776;0.181267;0.1834;
-          0.186667;0.211667;0.2138;0.217067;0.359867;0.362;0.365267;0.3676;0.369733;0.373;0.3826;0.384733;
-          0.388;0.39;0.392133;0.3954;0.3996;0.401733;0.405;0.417267;0.4194;0.422667;0.426333;0.428467;
-          0.431733;0.449067;0.4512;0.454467;0.466067;0.4682;0.471467;0.481267;0.4834;0.486667;0.490333;0.492467;
-          0.495733;0.498067;0.5002;0.503467;0.504467;0.5066;0.509867;0.515533;0.517667;0.520933;0.522933;0.525067;
-          0.528333;0.5456;0.547733;0.551;0.7184;0.720533;0.7238;0.734467;0.7366;0.739867;0.7422;0.744333;
-          0.7476;0.7646;0.766733;0.77;0.784867;0.787;0.790267;0.815067;0.8172;0.820467;0.840667;0.8428;
-          0.846067;0.848867;0.851;0.854267;0.855867;0.858;0.861267;0.8876;0.889733;0.893;1"
+        <animate attributeName="x" dur="20s" repeatCount="indefinite" calcMode="discrete"
+          keyTimes="0;0.0381;0.0397;0.04215;0.0487;0.0503;0.05275;0.05515;0.05675;0.0592;0.0679;0.0695;
+          0.07195;0.0861;0.0877;0.09015;0.1239;0.1255;0.12795;0.12915;0.13075;0.1332;0.13595;0.13755;
+          0.14;0.15875;0.16035;0.1628;0.3699;0.3715;0.37395;0.3757;0.3773;0.37975;0.38695;0.38855;
+          0.391;0.3925;0.3941;0.39655;0.3997;0.4013;0.40375;0.41295;0.41455;0.417;0.41975;0.42135;
+          0.4238;0.4368;0.4384;0.44085;0.44955;0.45115;0.4536;0.46095;0.46255;0.465;0.46775;0.46935;
+          0.4718;0.47355;0.47515;0.4776;0.47835;0.47995;0.4824;0.48665;0.48825;0.4907;0.4922;0.4938;
+          0.49625;0.5092;0.5108;0.51325;0.7688;0.7704;0.77285;0.78085;0.78245;0.7849;0.78665;0.78825;
+          0.7907;0.80345;0.80505;0.8075;0.81865;0.82025;0.8227;0.8413;0.8429;0.84535;0.8605;0.8621;
+          0.86455;0.86665;0.86825;0.8707;0.8719;0.8735;0.87595;0.8957;0.8973;0.89975;1"
           values="0;2;2;0;0;0;0;1;1;0;-1;-1;0;-1;-1;
           0;2;2;0;1;1;0;1;1;0;2;2;0;1;1;
           0;-1;-1;0;-1;-1;0;1;1;0;-1;-1;0;0;0;
@@ -399,16 +437,16 @@
           0;2;2;0;1;1;0;-1;-1;0;-1;-1;0;0;0;
           0;-1;-1;0;2;2;0;1;1;0;1;1;0;2;2;
           0;0"/>
-        <animate attributeName="y" dur="15s" repeatCount="indefinite" calcMode="discrete"
-          keyTimes="0;0.0508;0.052933;0.0562;0.064933;0.067067;0.070333;0.073533;0.075667;0.078933;0.090533;0.092667;
-          0.095933;0.1148;0.116933;0.1202;0.1652;0.167333;0.1706;0.1722;0.174333;0.1776;0.181267;0.1834;
-          0.186667;0.211667;0.2138;0.217067;0.359867;0.362;0.365267;0.3676;0.369733;0.373;0.3826;0.384733;
-          0.388;0.39;0.392133;0.3954;0.3996;0.401733;0.405;0.417267;0.4194;0.422667;0.426333;0.428467;
-          0.431733;0.449067;0.4512;0.454467;0.466067;0.4682;0.471467;0.481267;0.4834;0.486667;0.490333;0.492467;
-          0.495733;0.498067;0.5002;0.503467;0.504467;0.5066;0.509867;0.515533;0.517667;0.520933;0.522933;0.525067;
-          0.528333;0.5456;0.547733;0.551;0.7184;0.720533;0.7238;0.734467;0.7366;0.739867;0.7422;0.744333;
-          0.7476;0.7646;0.766733;0.77;0.784867;0.787;0.790267;0.815067;0.8172;0.820467;0.840667;0.8428;
-          0.846067;0.848867;0.851;0.854267;0.855867;0.858;0.861267;0.8876;0.889733;0.893;1"
+        <animate attributeName="y" dur="20s" repeatCount="indefinite" calcMode="discrete"
+          keyTimes="0;0.0381;0.0397;0.04215;0.0487;0.0503;0.05275;0.05515;0.05675;0.0592;0.0679;0.0695;
+          0.07195;0.0861;0.0877;0.09015;0.1239;0.1255;0.12795;0.12915;0.13075;0.1332;0.13595;0.13755;
+          0.14;0.15875;0.16035;0.1628;0.3699;0.3715;0.37395;0.3757;0.3773;0.37975;0.38695;0.38855;
+          0.391;0.3925;0.3941;0.39655;0.3997;0.4013;0.40375;0.41295;0.41455;0.417;0.41975;0.42135;
+          0.4238;0.4368;0.4384;0.44085;0.44955;0.45115;0.4536;0.46095;0.46255;0.465;0.46775;0.46935;
+          0.4718;0.47355;0.47515;0.4776;0.47835;0.47995;0.4824;0.48665;0.48825;0.4907;0.4922;0.4938;
+          0.49625;0.5092;0.5108;0.51325;0.7688;0.7704;0.77285;0.78085;0.78245;0.7849;0.78665;0.78825;
+          0.7907;0.80345;0.80505;0.8075;0.81865;0.82025;0.8227;0.8413;0.8429;0.84535;0.8605;0.8621;
+          0.86455;0.86665;0.86825;0.8707;0.8719;0.8735;0.87595;0.8957;0.8973;0.89975;1"
           values="0;-1;1;0;-1;1;0;-1;1;0;-1;1;0;-1;1;
           0;-1;1;0;-1;1;0;-1;1;0;-1;2;0;-1;1;
           0;-1;1;0;-1;1;0;-1;1;0;-1;1;0;-1;1;
@@ -419,25 +457,74 @@
           0;0"/>
       </use>
       <use class="steady" href="#typing-hand-right"/>
+      </g>
+      <use id="coffee-at-rest" class="steady" href="#coffee-mug" x="246" y="157"/>
+      <use id="coffee-movement" class="motion" href="#coffee-tilt" x="246" y="157">
+        <animate attributeName="x" dur="20s" repeatCount="indefinite" calcMode="linear"
+          keyTimes="0;0.205;0.211;0.2225;0.237;0.251;0.258;0.281;0.2885;0.3;0.314;0.325;1" values="246;246;249;273;304;326;329;329;325;303;269;246;246"/>
+        <animate attributeName="y" dur="20s" repeatCount="indefinite" calcMode="linear"
+          keyTimes="0;0.205;0.211;0.2225;0.237;0.251;0.258;0.281;0.2885;0.3;0.314;0.325;1" values="157;157;156;146;134;126;124;124;127;138;150;157;157"/>
+      </use>
+      <g id="coffee-reach" class="motion" opacity="0">
+        <animate attributeName="opacity" dur="20s" repeatCount="indefinite" calcMode="discrete"
+          keyTimes="0;0.178;0.3465;1" values="0;1;0;0"/>
+        <path id="coffee-reach-sleeve" d="M 363 167 L 349 176 L 327 177 L 327 171 L 345 166 L 357 157 Z" fill="#425672" stroke="#253a52" stroke-width="1">
+          <animate attributeName="d" dur="20s" repeatCount="indefinite" calcMode="linear"
+          keyTimes="0;0.178;0.185;0.1975;0.205;0.211;0.2225;0.237;0.251;0.258;0.281;0.2885;0.3;0.314;0.325;0.331;0.341;0.3465;1" values="M 363 167 L 349 176 L 327 177 L 327 171 L 345 166 L 357 157 Z;M 363 167 L 349 176 L 327 177 L 327 171 L 345 166 L 357 157 Z;M 363 167 L 343 180 L 320 177 L 320 171 L 339 170 L 357 157 Z;M 363 167 L 323 186 L 284 173 L 286 167 L 321 174 L 357 157 Z;M 362 168 L 311 187 L 265 172 L 267 166 L 311 175 L 358 156 Z;M 362 168 L 314 186 L 268 171 L 270 165 L 314 174 L 358 156 Z;M 362 168 L 327 181 L 292 161 L 294 155 L 327 171 L 358 156 Z;M 364 167 L 339 182 L 321 147 L 327 145 L 341 174 L 356 157 Z;M 365 166 L 345 181 L 343 138 L 349 138 L 347 177 L 355 158 Z;M 365 165 L 347 182 L 346 136 L 352 136 L 349 178 L 355 159 Z;M 365 165 L 347 182 L 346 136 L 352 136 L 349 178 L 355 159 Z;M 365 166 L 344 182 L 342 139 L 348 139 L 346 178 L 355 158 Z;M 363 167 L 333 183 L 320 151 L 326 149 L 335 175 L 357 157 Z;M 362 168 L 317 184 L 287 165 L 291 159 L 317 174 L 358 156 Z;M 362 168 L 311 188 L 265 172 L 267 166 L 311 176 L 358 156 Z;M 362 168 L 311 188 L 265 172 L 267 166 L 311 176 L 358 156 Z;M 363 167 L 336 182 L 306 176 L 306 170 L 334 170 L 357 157 Z;M 363 167 L 349 176 L 327 177 L 327 171 L 345 166 L 357 157 Z;M 363 167 L 349 176 L 327 177 L 327 171 L 345 166 L 357 157 Z"/>
+        </path>
+        <path d="M 360 158 L 347 168 L 327 172" fill="none" stroke="#71839a" stroke-width="2" opacity=".68">
+          <animate attributeName="d" dur="20s" repeatCount="indefinite" calcMode="linear"
+          keyTimes="0;0.178;0.185;0.1975;0.205;0.211;0.2225;0.237;0.251;0.258;0.281;0.2885;0.3;0.314;0.325;0.331;0.341;0.3465;1" values="M 360 158 L 347 168 L 327 172;M 360 158 L 347 168 L 327 172;M 360 158 L 341 172 L 320 172;M 360 158 L 322 177 L 285 168;M 360 158 L 311 178 L 266 167;M 360 158 L 314 177 L 269 166;M 360 158 L 327 173 L 293 156;M 360 158 L 340 175 L 324 144;M 360 158 L 346 176 L 346 136;M 360 158 L 348 177 L 349 134;M 360 158 L 348 177 L 349 134;M 360 158 L 345 177 L 345 137;M 360 158 L 334 176 L 323 148;M 360 158 L 317 176 L 289 160;M 360 158 L 311 179 L 266 167;M 360 158 L 311 179 L 266 167;M 360 158 L 335 173 L 306 171;M 360 158 L 347 168 L 327 172;M 360 158 L 347 168 L 327 172"/>
+        </path>
+        <use id="coffee-reach-grip" href="#investigator-grip" x="327" y="174">
+          <animate attributeName="x" dur="20s" repeatCount="indefinite" calcMode="linear"
+          keyTimes="0;0.178;0.185;0.1975;0.205;0.211;0.2225;0.237;0.251;0.258;0.281;0.2885;0.3;0.314;0.325;0.331;0.341;0.3465;1" values="327;327;320;285;266;269;293;324;346;349;349;345;323;289;266;266;306;327;327"/>
+          <animate attributeName="y" dur="20s" repeatCount="indefinite" calcMode="linear"
+          keyTimes="0;0.178;0.185;0.1975;0.205;0.211;0.2225;0.237;0.251;0.258;0.281;0.2885;0.3;0.314;0.325;0.331;0.341;0.3465;1" values="174;174;174;170;169;168;158;146;138;136;136;139;150;162;169;169;173;174;174"/>
+        </use>
+      </g>
+      <g id="phone-reach" class="motion" opacity="0">
+        <animate attributeName="opacity" dur="20s" repeatCount="indefinite" calcMode="discrete"
+          keyTimes="0;0.5415;0.7015;1" values="0;1;0;0"/>
+        <path id="phone-reach-sleeve" d="M 363 167 L 349 176 L 327 177 L 327 171 L 345 166 L 357 157 Z" fill="#425672" stroke="#253a52" stroke-width="1">
+          <animate attributeName="d" dur="20s" repeatCount="indefinite" calcMode="linear"
+          keyTimes="0;0.5415;0.5495;0.558;0.5685;0.574;0.5815;0.5915;0.602;0.61;0.635;0.642;0.654;0.669;0.674;0.684;0.693;0.7015;1" values="M 363 167 L 349 176 L 327 177 L 327 171 L 345 166 L 357 157 Z;M 363 167 L 349 176 L 327 177 L 327 171 L 345 166 L 357 157 Z;M 366 164 L 354 185 L 341 180 L 343 174 L 350 177 L 354 160 Z;M 366 160 L 370 182 L 375 175 L 379 179 L 368 188 L 354 164 Z;M 364 158 L 382 179 L 410 170 L 412 176 L 380 189 L 356 166 Z;M 364 158 L 384 180 L 415 171 L 417 177 L 382 190 L 356 166 Z;M 364 157 L 385 177 L 415 163 L 417 169 L 385 187 L 356 167 Z;M 363 157 L 386 172 L 410 153 L 414 157 L 386 182 L 357 167 Z;M 363 157 L 384 169 L 406 145 L 410 149 L 386 179 L 357 167 Z;M 363 157 L 383 169 L 405 146 L 409 150 L 385 179 L 357 167 Z;M 363 157 L 384 169 L 405 145 L 409 149 L 386 179 L 357 167 Z;M 363 157 L 385 170 L 407 147 L 411 151 L 387 180 L 357 167 Z;M 363 157 L 386 174 L 410 155 L 414 159 L 386 184 L 357 167 Z;M 364 158 L 384 179 L 415 171 L 417 177 L 382 189 L 356 166 Z;M 364 158 L 384 179 L 415 171 L 417 177 L 382 189 L 356 166 Z;M 365 159 L 372 181 L 384 175 L 386 181 L 370 189 L 355 165 Z;M 366 164 L 352 183 L 347 177 L 353 175 L 352 179 L 354 160 Z;M 363 167 L 349 176 L 327 177 L 327 171 L 345 166 L 357 157 Z;M 363 167 L 349 176 L 327 177 L 327 171 L 345 166 L 357 157 Z"/>
+        </path>
+        <path d="M 360 158 L 347 168 L 327 172" fill="none" stroke="#71839a" stroke-width="2" opacity=".68">
+          <animate attributeName="d" dur="20s" repeatCount="indefinite" calcMode="linear"
+          keyTimes="0;0.5415;0.5495;0.558;0.5685;0.574;0.5815;0.5915;0.602;0.61;0.635;0.642;0.654;0.669;0.674;0.684;0.693;0.7015;1" values="M 360 158 L 347 168 L 327 172;M 360 158 L 347 168 L 327 172;M 360 158 L 352 178 L 342 175;M 360 158 L 369 182 L 377 175;M 360 158 L 381 181 L 411 171;M 360 158 L 383 182 L 416 172;M 360 158 L 385 179 L 416 164;M 360 158 L 386 174 L 412 153;M 360 158 L 385 171 L 408 145;M 360 158 L 384 171 L 407 146;M 360 158 L 385 171 L 407 145;M 360 158 L 386 172 L 409 147;M 360 158 L 386 176 L 412 155;M 360 158 L 383 181 L 416 172;M 360 158 L 383 181 L 416 172;M 360 158 L 371 182 L 385 176;M 360 158 L 352 178 L 350 174;M 360 158 L 347 168 L 327 172;M 360 158 L 347 168 L 327 172"/>
+        </path>
+        <use id="phone-reach-grip" href="#investigator-grip" x="327" y="174">
+          <animate attributeName="x" dur="20s" repeatCount="indefinite" calcMode="linear"
+          keyTimes="0;0.5415;0.5495;0.558;0.5685;0.574;0.5815;0.5915;0.602;0.61;0.635;0.642;0.654;0.669;0.674;0.684;0.693;0.7015;1" values="327;327;342;377;411;416;416;412;408;407;407;409;412;416;416;385;350;327;327"/>
+          <animate attributeName="y" dur="20s" repeatCount="indefinite" calcMode="linear"
+          keyTimes="0;0.5415;0.5495;0.558;0.5685;0.574;0.5815;0.5915;0.602;0.61;0.635;0.642;0.654;0.669;0.674;0.684;0.693;0.7015;1" values="174;174;177;177;173;174;166;155;147;148;147;149;157;174;174;178;176;174;174"/>
+        </use>
+      </g>
     </g>
 
     <g shape-rendering="crispEdges">
-      <g class="motion">
-        <path d="M410 174h2v-4h3v-4h16v2h3v4h-3v3h-19v-1z" fill="#151a2d"/>
-        <path d="M413 172h3v-4h14v3h-2v2h-15z" fill="#3c3862"/>
-        <path d="M417 169h10v2h-10z" fill="#84a7d3" opacity=".78"/>
-        <animateTransform attributeName="transform" type="translate" values="0 0;0 0;-1 0;1 0;-1 0;1 0;0 0;0 0" keyTimes="0;.50;.52;.53;.54;.55;.57;1" dur="15s" repeatCount="indefinite" calcMode="discrete"/>
-      </g>
-      <g class="steady">
-        <path d="M410 174h2v-4h3v-4h16v2h3v4h-3v3h-19v-1z" fill="#151a2d"/>
-        <path d="M413 172h3v-4h14v3h-2v2h-15z" fill="#3c3862"/>
-        <path d="M417 169h10v2h-10z" fill="#84a7d3" opacity=".78"/>
-      </g>
-      <g class="motion" opacity="0">
+      <use class="steady" href="#phone-desktop"/>
+      <use id="phone-on-desk" class="motion" href="#phone-desktop" x="0">
+        <animate attributeName="x" dur="20s" repeatCount="indefinite" calcMode="discrete"
+          keyTimes="0;0.5275;0.531;0.5345;0.5375;0.541;0.544;0.5475;0.551;0.555;1" values="0;0;-1.6;1.4;-1.5;1.4;-1.4;1.3;-1.2;0;0"/>
+        <animate attributeName="opacity" dur="20s" repeatCount="indefinite" calcMode="discrete"
+          keyTimes="0;0.574;0.671;1" values="1;0;1;1"/>
+      </use>
+      <use id="phone-in-hand" class="motion" href="#phone-portrait" x="410" y="162" opacity="0">
+        <animate attributeName="opacity" dur="20s" repeatCount="indefinite" calcMode="discrete"
+          keyTimes="0;0.574;0.671;1" values="0;1;0;0"/>
+        <animate attributeName="x" dur="20s" repeatCount="indefinite" calcMode="linear"
+          keyTimes="0;0.574;0.5815;0.5915;0.602;0.61;0.635;0.642;0.654;0.669;1" values="410;410;410;406;402;401;401;403;406;410;410"/>
+        <animate attributeName="y" dur="20s" repeatCount="indefinite" calcMode="linear"
+          keyTimes="0;0.574;0.5815;0.5915;0.602;0.61;0.635;0.642;0.654;0.669;1" values="162;162;154;143;135;136;135;137;145;162;162"/>
+      </use>
+      <g id="phone-notification" class="motion" opacity="0">
         <path d="M406 173v-4h1v-3h2v1h-1v4h-1v2zM435 168h2v4h-1v3h-2v-1h1zM402 173v-5h2v-4h1v4h-1v5zM439 167h1v6h-2v2h-1v-3h2z" fill="#c7adf8"/>
         <path d="M401 147h37v13h-11l-4 4v-4h-22z" fill="#4b3d66" stroke="#b497e5" stroke-width=".7"/>
         <text x="419.5" y="155.5" text-anchor="middle" font-family="Consolas, monospace" font-size="5.2" fill="#f3e4fd">CASE UPDATE</text>
-        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.47;.51;.59;.67;1" dur="15s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" dur="20s" repeatCount="indefinite" calcMode="linear"
+          keyTimes="0;0.5275;0.5345;0.5545;0.5705;1" values="0;0;1;1;0;0"/>
       </g>
     </g>
     <g shape-rendering="crispEdges">

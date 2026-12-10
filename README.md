@@ -1,6 +1,6 @@
 # Yuvraj Singh
 
-<img src="./assets/night-shift.svg" alt="Night Shift. A pixel-art investigator types each character in sync with the terminal, with rain outside, steaming coffee, and a buzzing phone." width="960">
+<img src="./assets/night-shift.svg" alt="Night Shift. A pixel-art investigator types in sync with the terminal, sips coffee, checks a buzzing phone, and returns to the keyboard in a rainy night office." width="960">
 
 **Cybersecurity · Detection engineering · Digital forensics**
 
