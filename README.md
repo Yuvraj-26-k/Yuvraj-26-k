@@ -1,6 +1,6 @@
 # Yuvraj Singh
 
-<img src="./assets/solar-system.svg" alt="Four project planets orbit a sun as shooting stars cross the chart." width="960">
+<img src="./assets/night-shift.svg" alt="Night Shift. Pixel-art investigator at a PC beside a rainy night window, with a running terminal, steaming coffee, and a buzzing phone." width="960">
 
 **Cybersecurity · Detection engineering · Digital forensics**
 
@@ -9,29 +9,24 @@ triage suspicious activity, inspect network signals, and document evidence.
 I study ethical hacking and cybercrime investigation through authorized labs,
 with an emphasis on detection and incident reporting.
 
-[Project planets](#project-planets) · [Field notes](#field-notes) · [Portfolio](https://github.com/Yuvraj-26-k/projects)
+[Repositories](#repositories) · [Field notes](#field-notes) · [Portfolio](https://github.com/Yuvraj-26-k/projects)
 
-## Project planets
+## Repositories
 
-<p>
-  <a href="https://github.com/Yuvraj-26-k/phish"><img width="328" src="./assets/planet-phish.svg" alt="Phish Triage on GitHub — terminal-based phishing and endpoint triage"></a>
-  <a href="https://github.com/Yuvraj-26-k/Sentinel-AI"><img width="328" src="./assets/planet-sentinel.svg" alt="Sentinel-AI on GitHub — Python network monitoring and service evidence"></a>
-  <a href="https://github.com/Yuvraj-26-k/security-evidence-collector"><img width="328" src="./assets/planet-evidence.svg" alt="Security Evidence Collector on GitHub — local file metadata and DFIR reporting"></a>
-  <a href="https://github.com/Yuvraj-26-k/cybersecurity-field-notes"><img width="328" src="./assets/planet-field-notes.svg" alt="Cybersecurity Field Notes on GitHub — authorized lab study guides and report templates"></a>
+<p align="center">
+  <a href="https://github.com/Yuvraj-26-k/phish"><img width="328" src="./assets/case-phish.svg" alt="Phish Triage — offline email analysis and endpoint case triage"></a>
+  <a href="https://github.com/Yuvraj-26-k/Security-Operation-Center"><img width="328" src="./assets/case-soc.svg" alt="SentinelSOC — Windows Sysmon events and analyst alert triage"></a>
+  <a href="https://github.com/Yuvraj-26-k/security-evidence-collector"><img width="328" src="./assets/case-evidence.svg" alt="Security Evidence Collector — local file metadata, ExifTool tags, hashes, and reports"></a>
+  <a href="https://github.com/Yuvraj-26-k/Sentinel-AI"><img width="328" src="./assets/case-network.svg" alt="Sentinel-AI — Python network monitoring and service evidence"></a>
+  <a href="https://github.com/Yuvraj-26-k/soc-log-analyzer"><img width="328" src="./assets/case-logs.svg" alt="SOC Log Analyzer — text-log summaries and candidate indicators"></a>
+  <a href="https://github.com/Yuvraj-26-k/cybersecurity-field-notes"><img width="328" src="./assets/case-notes.svg" alt="Cybersecurity Field Notes — authorized labs and investigation report templates"></a>
 </p>
-
-<details>
-<summary><strong>More SOC and investigation tools</strong></summary>
-
-- [SentinelSOC](https://github.com/Yuvraj-26-k/Security-Operation-Center) · A local React and FastAPI dashboard for Windows Sysmon events, alerts, and analyst triage.
-- [SOC Log Analyzer](https://github.com/Yuvraj-26-k/soc-log-analyzer) · A Python CLI for summarizing logs and identifying candidate indicators.
-- [App Lens](https://github.com/Yuvraj-26-k/app-lens) · A Bash CLI for inspecting executable metadata and sections.
-
-</details>
 
 <details>
 <summary><strong>Other projects and tools</strong></summary>
 
+- [App Lens](https://github.com/Yuvraj-26-k/app-lens) · A Bash CLI for inspecting executable metadata and sections.
+- [Site Advisory Check](https://github.com/Yuvraj-26-k/site-advisory-check) · Passive software inventory and advisory matching.
 - [StarPass](https://github.com/Yuvraj-26-k/Starpass) · A Python password-generation learning project with documented limitations.
 - [Hash Generator](https://github.com/Yuvraj-26-k/Hash-Generator) · A Python utility for exploring text digests and generating reports.
 - [SHEild](https://github.com/Yuvraj-26-k/SHEild) · A public-safety prototype built around maps and historical crime data.

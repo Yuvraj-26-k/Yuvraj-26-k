@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="344" height="88" viewBox="0 0 344 88">
+  <title>Phish Triage</title>
+  <defs><linearGradient id="panel"><stop stop-color="#163349"/><stop offset=".46" stop-color="#172136"/><stop offset="1" stop-color="#111a2d"/></linearGradient></defs>
+  <rect x=".5" y=".5" width="343" height="87" rx="9.5" fill="url(#panel)" stroke="#305773"/>
+  <g shape-rendering="crispEdges">
+    <path d="M16 13h49v62H16z" fill="#0c1424" opacity=".48"/>
+    <path d="M15 22v-9h9m32 0h9v9m0 43v9h-9m-32 0h-9v-9" fill="none" stroke="#72ccad" opacity=".52"/>
+    <g transform="translate(22 26)"><path d="M3 6h3v3h-3zM6 6h3v3h-3zM9 6h3v3h-3zM12 6h3v3h-3zM15 6h3v3h-3zM18 6h3v3h-3zM21 6h3v3h-3zM24 6h3v3h-3zM27 6h3v3h-3zM30 6h3v3h-3zM3 9h3v3h-3zM30 9h3v3h-3zM3 12h3v3h-3zM30 12h3v3h-3zM3 15h3v3h-3zM30 15h3v3h-3zM3 18h3v3h-3zM30 18h3v3h-3zM3 21h3v3h-3zM9 21h3v3h-3zM24 21h3v3h-3zM30 21h3v3h-3zM3 24h3v3h-3zM30 24h3v3h-3zM3 27h3v3h-3zM6 27h3v3h-3zM9 27h3v3h-3zM12 27h3v3h-3zM15 27h3v3h-3zM18 27h3v3h-3zM21 27h3v3h-3zM24 27h3v3h-3zM27 27h3v3h-3zM30 27h3v3h-3z" fill="#b5eaba"/><path d="M6 9h3v3h-3zM9 9h3v3h-3zM12 9h3v3h-3zM15 9h3v3h-3zM18 9h3v3h-3zM21 9h3v3h-3zM24 9h3v3h-3zM27 9h3v3h-3zM9 12h3v3h-3zM12 12h3v3h-3zM15 12h3v3h-3zM18 12h3v3h-3zM21 12h3v3h-3zM24 12h3v3h-3zM6 15h3v3h-3zM12 15h3v3h-3zM15 15h3v3h-3zM18 15h3v3h-3zM21 15h3v3h-3zM27 15h3v3h-3zM6 18h3v3h-3zM9 18h3v3h-3zM24 18h3v3h-3zM27 18h3v3h-3zM6 21h3v3h-3zM12 21h3v3h-3zM15 21h3v3h-3zM18 21h3v3h-3zM21 21h3v3h-3zM27 21h3v3h-3zM9 24h3v3h-3zM12 24h3v3h-3zM15 24h3v3h-3zM18 24h3v3h-3zM21 24h3v3h-3zM24 24h3v3h-3z" fill="#72ccad"/><path d="M6 12h3v3h-3zM27 12h3v3h-3zM9 15h3v3h-3zM24 15h3v3h-3zM12 18h3v3h-3zM15 18h3v3h-3zM18 18h3v3h-3zM21 18h3v3h-3zM6 24h3v3h-3zM27 24h3v3h-3z" fill="#305773"/></g>
+    <path d="M78 22h5v5h-5z" fill="#72ccad"/>
+    <path d="M78 68h224v1H78z" fill="#305773" opacity=".66"/>
+    <path d="M309 36h18v18h-18z" fill="#163349"/>
+    <path d="M315 49h2v-2h2v-2h2v-2h-5v-2h7v7h-2v-2h-2v2h-2v2h-2z" fill="#b5eaba"/>
+  </g>
+  <text x="90" y="27" fill="#b5eaba" font-family="Consolas, ui-monospace, monospace" font-size="10" letter-spacing="1">PHISHING &amp; ENDPOINT</text>
+  <text x="78" y="54" fill="#eef2ff" font-family="system-ui, Segoe UI, sans-serif" font-size="20" font-weight="650">Phish Triage</text>
+</svg>

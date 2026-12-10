@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="344" height="88" viewBox="0 0 344 88">
+  <title>Cybersecurity Field Notes</title>
+  <defs><linearGradient id="panel"><stop stop-color="#392c48"/><stop offset=".46" stop-color="#172136"/><stop offset="1" stop-color="#111a2d"/></linearGradient></defs>
+  <rect x=".5" y=".5" width="343" height="87" rx="9.5" fill="url(#panel)" stroke="#674461"/>
+  <g shape-rendering="crispEdges">
+    <path d="M16 13h49v62H16z" fill="#0c1424" opacity=".48"/>
+    <path d="M15 22v-9h9m32 0h9v9m0 43v9h-9m-32 0h-9v-9" fill="none" stroke="#ca8ca7" opacity=".52"/>
+    <g transform="translate(22 26)"><path d="M6 3h3v3h-3zM9 3h3v3h-3zM12 3h3v3h-3zM15 3h3v3h-3zM18 3h3v3h-3zM21 3h3v3h-3zM24 3h3v3h-3zM27 3h3v3h-3zM6 6h3v3h-3zM27 6h3v3h-3zM3 9h3v3h-3zM6 9h3v3h-3zM27 9h3v3h-3zM6 12h3v3h-3zM27 12h3v3h-3zM3 15h3v3h-3zM6 15h3v3h-3zM27 15h3v3h-3zM6 18h3v3h-3zM27 18h3v3h-3zM3 21h3v3h-3zM6 21h3v3h-3zM27 21h3v3h-3zM6 24h3v3h-3zM27 24h3v3h-3zM6 27h3v3h-3zM27 27h3v3h-3zM6 30h3v3h-3zM9 30h3v3h-3zM12 30h3v3h-3zM15 30h3v3h-3zM18 30h3v3h-3zM21 30h3v3h-3zM24 30h3v3h-3zM27 30h3v3h-3z" fill="#f8c4d1"/><path d="M9 6h3v3h-3zM12 6h3v3h-3zM15 6h3v3h-3zM18 6h3v3h-3zM21 6h3v3h-3zM24 6h3v3h-3zM9 9h3v3h-3zM12 9h3v3h-3zM15 9h3v3h-3zM18 9h3v3h-3zM21 9h3v3h-3zM24 9h3v3h-3zM9 12h3v3h-3zM24 12h3v3h-3zM9 15h3v3h-3zM12 15h3v3h-3zM15 15h3v3h-3zM18 15h3v3h-3zM21 15h3v3h-3zM24 15h3v3h-3zM9 18h3v3h-3zM24 18h3v3h-3zM9 21h3v3h-3zM12 21h3v3h-3zM15 21h3v3h-3zM18 21h3v3h-3zM21 21h3v3h-3zM24 21h3v3h-3zM9 24h3v3h-3zM18 24h3v3h-3zM21 24h3v3h-3zM24 24h3v3h-3zM9 27h3v3h-3zM12 27h3v3h-3zM15 27h3v3h-3zM18 27h3v3h-3zM21 27h3v3h-3zM24 27h3v3h-3z" fill="#ca8ca7"/><path d="M12 12h3v3h-3zM15 12h3v3h-3zM18 12h3v3h-3zM21 12h3v3h-3zM12 18h3v3h-3zM15 18h3v3h-3zM18 18h3v3h-3zM21 18h3v3h-3zM12 24h3v3h-3zM15 24h3v3h-3z" fill="#674461"/></g>
+    <path d="M78 22h5v5h-5z" fill="#ca8ca7"/>
+    <path d="M78 68h224v1H78z" fill="#674461" opacity=".66"/>
+    <path d="M309 36h18v18h-18z" fill="#392c48"/>
+    <path d="M315 49h2v-2h2v-2h2v-2h-5v-2h7v7h-2v-2h-2v2h-2v2h-2z" fill="#f8c4d1"/>
+  </g>
+  <text x="90" y="27" fill="#f8c4d1" font-family="Consolas, ui-monospace, monospace" font-size="10" letter-spacing="1">LABS &amp; CASE DOCUMENTATION</text>
+  <text x="78" y="54" fill="#eef2ff" font-family="system-ui, Segoe UI, sans-serif" font-size="16.1" font-weight="650">Cybersecurity Field Notes</text>
+</svg>
